@@ -25,7 +25,6 @@ fi
 if [ -d "$HOME/.local/bin" ] ; then
     PATH="$HOME/.local/bin:$PATH"
 fi
-export PATH=$PATH:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32
 #:/mnt/c/Users/Miky/AppData/Local/Programs/Microsoft\ VS\ Code/bin
 eval "$(oh-my-posh --init --shell bash --config ~/jandedobbeleer.omp.json)"
 eval "$(zoxide init bash)"
@@ -36,8 +35,6 @@ export BROWSER="/mnt/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe
 [ -e ~/.docker/config.json ] && rm ~/.docker/config.json
 # Pyenv environment variables
 export PYENV_ROOT="$HOME/.pyenv"
-export PATH="$PYENV_ROOT/bin:$PATH"
-export PATH=$PATH:/usr/local/go/bin
 alias code-insiders='/mnt/c/Users/Miky/AppData/Local/Programs/Microsoft\ VS\ Code\ Insiders/bin/code-insiders'
 alias dockerstart='/mnt/c/Program\ Files/Docker/Docker/Docker\ Desktop.exe'
 # Pyenv initialization
@@ -46,10 +43,7 @@ if command -v pyenv 1>/dev/null 2>&1; then
 fi
 source /usr/share/bash-completion/completions/git
 export FLYCTL_INSTALL="/home/miky/.fly"
-export PATH="$FLYCTL_INSTALL/bin:$PATH"
-export PATH="/mnt/c/Program Files/PowerShell/7:$PATH"
-export PATH="/home/miky/openapitools/:$PATH"
-export PATH="/home/miky/bin/:$PATH"
+export PATH="/home/miky/bin/:/home/miky/openapitools/:/mnt/c/Program Files/PowerShell/7:$FLYCTL_INSTALL/bin:$PYENV_ROOT/bin:$PATH:/usr/local/go/bin:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32"
 export COMPOSE_MENU="false"
 export GITHUB_TOKEN=$(gh auth token)
 # Vite+ bin (https://viteplus.dev)
